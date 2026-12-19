@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WG 客户端</string>
+    <string name="app_slogan">可配置服务端的 WireGuard 客户端</string>
+
+    <string name="server_section_title">服务端设置</string>
+    <string name="server_hint">服务端地址，如 https://vpn.example.com</string>
+    <string name="btn_save_server">保存</string>
+    <string name="toast_server_saved">服务端地址已保存</string>
+    <string name="toast_server_bad">地址格式不对，需以 http:// 或 https:// 开头</string>
+    <string name="toast_need_server">请先配置服务端地址</string>
+
+    <string name="status_inactive">未激活</string>
+    <string name="status_active">已激活</string>
+    <string name="status_hint">输入卡密后开始使用</string>
+    <string name="status_hint_no_server">请先在上方配置服务端地址</string>
+    <string name="status_days_left">剩余 %1$s 天</string>
+
+    <string name="hint_code">输入卡密</string>
+    <string name="btn_redeem">兑换</string>
+    <string name="btn_connect">一键连接</string>
+    <string name="btn_disconnect">断开连接</string>
+
+    <string name="purchase_hint_plain">卡密由服务提供方签发，请联系你的服务提供方获取</string>
+    <string name="footer">客户端框架 · 不包含服务端 · 需自行配置兼容 API</string>
+
+    <string name="toast_need_code">先输入卡密</string>
+    <string name="toast_code_bad">卡密无效或已过期</string>
+    <string name="toast_redeemed">兑换成功，剩余 %1$s 天</string>
+    <string name="toast_expired">卡密已过期，请重新获取</string>
+    <string name="toast_need_vpn_permission">需要授权 VPN 才能连接</string>
+    <string name="toast_no_config">缺少连接配置，请重新兑换卡密</string>
+    <string name="toast_connect_failed">连接失败</string>
+
+    <string name="update_title">发现新版本</string>
+    <string name="update_need">需要更新到 %1$s</string>
+    <string name="update_download">前往下载</string>
+    <string name="update_exit">退出</string>
+    <string name="toast_no_browser">没有可用浏览器</string>
+
+    <string name="notif_connected">%1$s · 已连接</string>
+</resources>
